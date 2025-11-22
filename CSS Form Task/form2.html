@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Your Account</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #4c71ff 50%, #e4ebf5 50%);
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 900px;
+      height: 500px;
+      background-color: white;
+      margin: 90px auto;
+      display: flex;
+      border-radius: 20px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+      margin-left: 243px;
+    }
+
+    .image-left {
+      flex: 1;
+      border-radius: 20px 0 0 20px;
+      overflow: hidden;
+     
+    }
+
+    .image-left img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .details {
+      flex: 1;
+      padding: 30px;
+      border-radius: 0 20px 20px 0;
+      background-color: #f8f4f4;
+    }
+
+    h3 {
+      text-align: center;
+      color: #333;
+    }
+
+    p.subtitle {
+      text-align: center;
+      color: gray;
+      font-size: 14px;
+    }
+
+    label {
+      display: block;
+      margin-top: 6px;
+      font-size: 10px;
+      color: #444;
+      font-size: 11px;
+     
+    }
+
+    input[type=text]{
+      width: 60%;
+      padding: 6px;
+      margin: 2px 0 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    input[type=password]{
+      width: 60%;
+      padding: 6px;
+      margin: 2px 0 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input[type=submit] {
+      width: 63%;
+      padding: 6px;
+      background-color: #4c71ff;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    input[type=submit]:hover {
+      background-color: #3655cc;
+    }
+
+    .terms {
+      font-size: 17px;
+      color: gray;
+      margin-bottom: 15px;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+
+    .social-icons img {
+      width: 40px;
+      height: 35px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Left Image Section -->
+    <div class="image-left">
+      <img src="https://i.pinimg.com/736x/56/58/66/5658664480741bfe046dbddfc9666490.jpg" alt="Image">
+    </div>
+        <!-- Right Form Section -->
+    <div class="details">
+      <h3>Create an Account</h3>
+      <p class="subtitle">It's free and easy</p>
+      <form>
+        <label style="margin-left: 80px;" for="fname">Your Name</label>
+        <input style="margin-left: 80px;" type="text" id="fname" name="firstname" placeholder="Enter your name">
+        <label style="margin-left: 80px;" for="email">E-mail or Phone</label>
+        <input style="margin-left: 80px;" type="text" id="email" name="email" placeholder="Type your e-mail or phone number">
+        <label style="margin-left: 80px;" for="pwd">Password</label>
+        <input  style="margin-left: 80px;"type="password" id="pwd" name="pwd" placeholder="Type your password">
+        <!-- <p style="margin-left: 70px;" style="font-size:2px; color:gray;">Must be 8 characters at least</p> -->
+         <p style="font-size: 11px ; margin-left: 80px; margin-top: -5px;">Must be 8 characters at least</p>
+        <label>
+          <input  style="margin-left: 80px;" type="checkbox" name="terms"> 
+          By creating an account means you agree to the terms <br> 
+          <lable style="margin-left: 80px;">and condition and our privacy policy.</lable>
+        </label> <br>
+        <input  style="margin-left: 80px;" type="submit" value="Register">
+      </form>
+      <div class="social-icons">
+        <img src="google img.jpg" alt="Google">
+        <img src="Apple img.jpg" alt="Apple">
+        <img src="Facebook img.jpg" alt="Facebook">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

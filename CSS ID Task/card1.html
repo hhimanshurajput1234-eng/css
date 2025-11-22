@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ID Card</title>
+  <style>
+    body {
+      background-color: #bfb7c5;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      height: 100vh;
+    }
+    .card {
+      width: 200px;
+      height: 300px;
+      border-radius: 15px;
+      border: 8px solid #fff;
+      box-shadow: 4px 8px 12px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      text-align: center;
+      background: linear-gradient(to right, #fff 70%, #0b4bb5 30%);
+      padding: 12px;
+    }
+     .front .logo {
+      color: #0b4bb5;
+      font-size: 16px;
+      font-weight: bold;
+      margin-left: -10px;
+    }
+    .front .slogan {
+      color: #7a7ad3;
+      font-size: 11px;
+      margin-bottom: 8px;
+      margin-left: -30px;
+    }
+    .id-photo {
+      width: 100px;
+      height: 100px;
+      border-radius: 80%;
+      object-fit: cover;
+      margin-left: 20px;
+      border: 10px solid #fff;
+         }
+    .name {
+      color: #0b4bb5;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 4px 0;
+      margin-left: -30px;
+    }
+    .role {
+      color: #7a7ad3;
+      font-size: 11px;
+      margin-left: -40px;
+    }
+    .info  {
+      color: #7a7ad3;
+      font-size: 10px;
+      margin-top: 30px;
+      text-align: left;
+      margin-left: 20px;
+    }
+    .back {
+      background: linear-gradient(to right, #fff 70%, #0b4bb5 30%);
+    }
+    .back .logo {
+      color: #0b4bb5;
+      font-size: 12px;
+      font-weight: bold;
+      margin-top: -10px;
+      margin-left: -50px;
+    }
+    .back .slogan {
+      color: #7a7ad3;
+      font-size: 10px;
+      margin-left: -30px;
+    }
+    .back .desc {
+      font-size: 10px;
+      color: #7a7ad3;
+      margin: 16px 0;
+      line-height: 1.3;
+      margin-top: 30px;
+      text-align: left;
+      margin-left: 10px;
+    }
+    .signature {
+    margin-top: 40px;
+      text-align: center;
+    }
+    .signature img {
+      width: 80px;
+      height: 40px;
+      margin-left: -90px;
+      margin-top: 40px;
+    }
+    .barcode {
+      width: 100px;
+      height: auto;
+      margin-top: -15px;
+      margin-left: -80px;
+    }
+    .circle {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: white;
+      margin-left:55px;
+      margin-top: -100px;
+    }
+  </style>
+</head>
+<body>
+   <div class="card front">
+    <div class="logo">Your Logo</div>
+    <div class="slogan">Your Logo Slogan Here</div>
+    <img class="id-photo" src="image2.jpg" alt="Employee Photo">
+    <div class="name">JOHN SMITH</div>
+    <div class="role">POSITION HERE</div>
+    <div class="info" >ID No. 123456788<br> 
+   DOR: MM/DD/YYYY<br>
+  ID No: 123456789<br>
+Gmail: john@gmail.com</div>
+  </div>
+  <div class="card back">
+ <br>
+   <div class="logo">YOUR LOGO</div>
+    <div class="slogan">Your Logo Slogan Here</div>
+    <p class="desc">
+      Lorem Ipsum is simply<br> dummy text of the printing <br> and typesetting.<br>
+      Lorem Ipsum has been the <br> industry's standard <br> dummy text.
+    </p>
+    <div class="circle"></div>
+    <div class="signature">
+      <img src="signeture.jpg" alt="Signature">
+    </div>
+    <img class="barcode" src="Barcode.jpg" alt="Barcode">
+  </div>
+</body>
+</html>

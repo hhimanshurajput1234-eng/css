@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card</title>
+    <style>
+    body{
+        background-color: rgb(136, 97, 173);
+        border-radius: 20px;
+        text-align: center;
+           }
+       p{text-align: center;
+        color: blue;
+       }
+       
+        .icard{
+              display: inline-flex;
+               justify-content: center;
+               align-items: center;
+              }
+         .front{
+              height: 390px;
+              width: 290px;
+              background:linear-gradient(to right, #ffffff 65%, blue 35%);
+              outline:2px;
+               margin-left: 350px;
+              margin-top: 100px;
+              border-radius: 20px;
+              outline: 8px solid white;
+            }
+            .div{
+              border-width: 240px;
+              height: 150px;
+              border-radius: 10px;
+              text-align: center;
+            }
+            .id-photo {
+             margin-block-end: 40px ;
+             width: 150px;
+             height: 150px;
+             border-radius: 120%;
+             object-fit: cover;
+             outline: 20px solid white;
+            }
+               img{
+                text-align: center;
+                margin-left: 25px;
+                margin-top: 40px;
+               }
+        .back{
+             height: 390px;
+             width: 290px;
+             background:linear-gradient(to right, white 65%, blue 35%);
+             margin-left: 690px;
+             margin-top: -400px;
+             border-radius: 20px;
+             padding-left: 5px;
+             outline: 8px solid white;
+           
+             }
+             
+            .signature {
+            margin-top: 30px;
+            margin-left: -120px;
+          }
+        .barcode{
+      margin-top: -110px;
+      margin-left: -120px;
+    }
+     </style>
+      </head>
+      <body>
+      <div class="id-card">
+        <div class="front" >
+        <div style="color:red" class="logo">Axiom Techguru</div>
+        <div style="color:rgb(148, 9, 113)"">Your Logo Slogan Here</div>
+        <div class="details"></div>
+        <img class="id-photo" src="image2.jpg" alt="Employee Photo"> 
+        <div style="color:red">Himanshu Rajput</div>
+        <div style="color:rgb(148, 9, 113)">POSITION HERE</div>
+        <div style="color:rgb(148, 9, 113)"><span>ID No:</span> 123456789</div>
+        <div style="color:rgb(148, 9, 113)"><span>DOR:</span> MM/DD/YEAR</div>
+        <div style="color:rgb(148, 9, 113)"><span>Email:</span> lorem@psum.com</div>
+        <div style="color:rgb(148, 9, 113)"><span>Phone: </span>+000-000-00</div>
+      </div>
+      </div>
+        </div>
+        </div>
+        <div class="back">
+        <p>YOUR LOGO</p>
+        <p>Your Logo Slogan Here</p>
+        <div class="details">
+     <div style="color: rgb(133, 6, 90);font-size: small;" >Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      Lorem Ipsum has been the industry's standard dummy text.</div> 
+    </div>
+    <div>
+  <!-- Signature -->
+       <div class="signature"></div>
+       <img class="signature" src="signeture.jpg" alt="signeture" width="120px"></div>
+       <img class="barcode" src="/Barcode.jpg" alt="Barcode" width="110px"> 
+        </div>
+         </div>
+        </div>
+       </body>
+</html>

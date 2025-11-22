@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Text Animation</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: rgb(221, 215, 252);
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+    .loader{
+        position: relative;
+        
+    }
+.loader h1 {
+  margin: 0;
+  padding: 0;
+  text-transform: uppercase;
+  font-size: 250px;
+  background-image: url(https://i.pinimg.com/736x/da/a3/9b/daa39bc739c0318631bf75bcc319226c.jpg);
+  background-repeat: repeat-x;
+  background-size: cover;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: watermove 5s linear infinite;
+}
+
+/* animation for water movement */
+@keyframes watermove {
+  0% {
+    background-position: 0% 100%;
+  }
+  50% {
+    background-position: 100% 0%;
+  }
+  100% {
+    background-position: 200% 100%;
+  }
+}
+</style>
+</head>
+<body>
+  <div class="loader">
+    <h1>HIMANSHU </h1>
+  </div>
+</body>
+</html>

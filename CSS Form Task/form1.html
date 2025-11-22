@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creat Your Account</title>
+</head>
+<style>
+    body{
+        background:linear-gradient(to right,#4c71ff 50%, #e4ebf5 50%);
+    }
+        form {
+  border-radius: 20px;
+  background: linear-gradient(to right,#f4f8fb 50%, white 50%);
+  padding : 20px;
+  width: 900px;
+  height: 600px;
+  margin-left: 200px;
+  margin-bottom: 200px;
+}
+label {display: block;}
+
+input[type=text], select {
+  width: 30%;
+  padding:10px;
+  margin: 9px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+box-sizing: border-box;
+}
+input[type=password],select{
+      width: 30%;
+  padding:10px;
+  margin: 9px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+box-sizing: border-box;
+}
+input[type=btn],select{
+ width: 30%;
+  padding:10px;
+  margin: 9px 0; 
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+box-sizing: border-box;
+  background-color: #45a049;
+}
+ 
+</style>
+<body>
+
+<form action="/action_page.php">
+    <h2 style="margin-left: 600px;">Creat Your Account</h2>
+<p style="margin-left: 650px;">It's free and easy</p>
+  <label style="margin-left: 550px;" for="fname">Your Name</label>
+  <input style="margin-left: 550px;" type="text" id="fname" name="firstname" placeholder="Enter Your name">
+  <label style="margin-left: 550px;" for="lname">E-mail or phone number</label>
+  <input style="margin-left: 550px;" type="text" id="lname" name="lastname" placeholder=" Type your e-mail or phone number">
+  <label style="margin-left: 550px;" for="pwd">Password</label>
+  <input style="margin-left: 550px;" type="password" id="pwd" name="pwd" placeholder="Type your password">
+  <text style="margin-left: 550px;">Must be & characters at least</text>
+  <input style="margin-left: 550px;" type="checkbox" id="account" name="account" value="account">
+  <label style="margin-left: 550px;" for="account"> By creating an account means you agree to <br>the terms and condition and our privacy policy.</label>
+ <input  style="margin-left: 550px;" type="button" value="Resister">
+    </form>
+</style>

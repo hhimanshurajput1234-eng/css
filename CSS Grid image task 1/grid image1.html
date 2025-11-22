@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Image Grid</title>
+        <style>
+            body{
+                background-color: cadetblue;
+            }
+            .container {
+                   display: grid;
+                   gap: 50px;
+                   grid-template-columns: auto auto auto auto auto auto auto auto;
+                   grid-template-rows: auto auto auto auto auto auto auto auto;
+                   background-color: rgb(38, 109, 175);
+                   padding: 30px;
+                   margin-left: 0px;
+           } 
+             .container > div {
+                  padding: 30px;
+                  text-align: center;
+            }
+            .item1{
+                grid-row: 1 / span 4;
+                grid-column: 1 / span 2;
+                border-radius: 10px;
+                position: relative;
+                width: 230px;
+                height: 150px;
+                margin-left: 230px;
+               
+            }
+            .item2{
+                grid-row: 1 / span 4;
+                grid-column: 2/ span 2;
+                border-radius: 10px;
+                  position: relative;
+                  margin-left: 120px;
+                  width: 230px;
+                  height: 150px;
+           }
+                .item3{
+                grid-row: 1 / span 7;
+                grid-column: 3 / span 2;
+                border-radius: 10px;
+                position: relative;
+                margin-left: 260px;
+                width: 230px;
+                height: 370px;
+                }
+                .item4{
+               grid-row: 1 / span 4;
+                grid-column: 4/ span 2;
+                border-radius: 10px;
+                  position: relative;
+                  margin-left: 260px;
+                  width: 230px;
+                    height: 150px;
+                }
+                .item5{
+                grid-row: 5 / span 2;
+                grid-column: 1 / span 1;
+                position: relative;
+                border-radius: 10px;
+                width: 75px;
+                height: 70px;
+                margin-left: 230px;
+                margin-top: -40px;
+                }
+                .item6{
+                grid-row: 5 / span 2;
+                grid-column: 2 / span 1;
+                position: relative;
+                border-radius: 10px;
+                width: 75px;
+                height: 70px;
+                margin-left: -30px;
+                margin-top: -40px;
+                }
+                .item7{
+                grid-row: 5 / span 2;
+                grid-column: 3 / span 1;
+                position: relative;
+                border-radius: 10px;
+                width: 230px;
+                height: 370px;
+                margin-left: -40px;
+                margin-top: -43px;
+                }
+                .item8{
+                grid-row: 5 / span 2;
+                grid-column: 4 / span 1;
+                position: relative;
+                border-radius: 10px;
+                margin-left: 260px;
+                width: 230px;
+                height: 150px;
+                margin-top: -40px;
+                }
+                .item9{
+                grid-row: 7 / span 2;
+                grid-column: 1 / span 1;
+                position: relative;
+                border-radius: 10px;
+                width: 75px;
+                height: 70px;
+                margin-top: -340px;
+                margin-left: 230px;
+                }
+                .item10{
+                grid-row: 7 / span 2;
+                grid-column: 2 / span 1;
+                position: relative;
+                border-radius: 10px;
+                width: 75px;
+                height: 70px;
+                margin-top: -340px;
+                margin-left: -30px;
+                }
+                .item11{
+                grid-row: 7 / span 2;
+                grid-column: 3 / span 1;
+                position: relative;
+                border-radius: 10px;
+                margin-left: -345px;
+                margin-top: -200px;
+                width: 230px;
+                height: 105px;
+                }
+                .item12{
+                grid-row: 7 / span 2;   
+                grid-column: 4 / span 1;
+                position: relative;
+                border-radius: 10px;
+                width: 530px;
+                height: 150px;
+                margin-top: -260px;
+                margin-left: -40px;}
+             .item1>img{
+                width: 125%;
+                height: 135%;
+                border-radius: 10px;
+                margin-left: -30px;
+                margin-top: -27px;
+             }
+             .item2>img{
+                width: 125%;
+                height: 135%;
+                border-radius: 10px;
+                margin-left: -29px;
+                margin-top: -27px;
+             }
+             .item3>img{
+                width: 125%;    
+                height: 115%;
+                border-radius: 10px;
+                margin-left: -29px;
+                margin-top: -28px;}
+                .item4>img{
+                width: 125%;
+                height: 135%;
+                border-radius: 10px;
+                margin-left: -29px;
+                margin-top: -27px;}
+            .item5>img{
+                width: 170%;    
+                height: 173%;
+                border-radius: 10px;    
+                margin-left: -30px;
+                margin-top: -27px;}
+            .item6>img{
+                width: 170%;    
+                height: 173%;
+                border-radius: 10px;
+                margin-left: -30px;
+                margin-top: -27px;}
+               .item7>img{
+                width: 125%;
+                height: 115%;
+                border-radius: 10px;
+                margin-left: -29px;
+                margin-top: -28px;}
+                 .item8>img{
+                width: 125%;
+                height: 135%;
+                border-radius: 10px;
+                margin-left: -29px;
+                margin-top: -27px;}
+                .item9>img{
+                width: 170%;
+                height: 173%;
+                border-radius: 10px;
+                margin-left: -30px;
+                margin-top: -27px;}
+                .item10>img{
+                width: 170%;
+                height: 173%;
+                border-radius: 10px;
+                margin-left: -30px;
+                margin-top: -27px;}
+                .item11>img{
+                width: 125%;
+                height: 135%;
+                border-radius: 10px;
+                margin-left: -29px;
+                margin-top: -27px;}
+                .item12>img{
+                width: 110%;
+                height: 135%;
+                border-radius: 10px;
+                margin-left: -29px;
+                margin-top: -27px;}
+    </style>
+    </head>
+    <body>
+        <div class="container">
+             <div class="item1"><img src="image 1.jpg"></div>
+             <div class="item2"><img src="image2.jpg"></div>
+             <div class="item3"><img src="image3.jpg"></div>    
+             <div class="item4"><img src="image4.jpg"></div>
+                <div class="item5"><img src="image5.jpg"></div>
+                <div class="item6"><img src="image6.jpg"></div>
+                <div class="item7"><img src="image7.jpg"></div>
+                <div class="item8"><img src="image8.jpg"></div>    
+                <div class="item9"><img src="image9.jpg"></div>
+                <div class="item10"><img src="image10.jpg"></div>
+                <div class="item11"><img src="image11.jpg"></div>
+               <div class="item12"><img src="image 12.jpg"></div>
+            
+</div>
+            </body>
+   </html>

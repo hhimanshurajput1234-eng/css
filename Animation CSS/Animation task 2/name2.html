@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Name</title>
+<style>
+body {
+  background-color: #9cdeff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Main Box */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  height: 250px;
+  border-radius: 25px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 100px rgba(91, 200, 236, 0.7);
+}
+
+/* Animated Background Image */
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 100%;
+  background: url('https://i.pinimg.com/736x/6a/e9/f5/6ae9f5ba1473916f11b5b9b690fb54c6.jpg') repeat-x;
+  background-size: cover;
+  animation: moveWater 6s linear infinite;
+  opacity: 1.6;
+  border-radius: 25px;
+}
+
+/* Water Movement Animation */
+@keyframes moveWater {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Text Styling */
+h1 {
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+  font-size: 100px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  background: linear-gradient(90deg, #ffffff, #b3e5ff, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 3s infinite linear;
+  text-align: center;
+  z-index: 1;
+  margin: 0;
+  padding-top: 60px;
+}
+/* Text Shimmer */
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>HIMANSHU RAJPUT</h1>
+  </div>
+</body>
+</html>

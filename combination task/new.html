@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nike Limited Edition</title>
+
+  <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous" />
+
+  <style>
+    body {
+      background: linear-gradient(75deg, #1d5bff, #c7ff17);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h2 {
+      margin: 0;
+      text-align: center;
+      font-weight: normal;
+      letter-spacing: 4px;
+      padding: 20px 0;
+      background: linear-gradient(45deg, #1d5bff, #c7ff17);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      color: white;
+
+    }
+
+    .main-section {
+      display: flex;
+      max-width: 1300px;
+      margin: 100px auto;
+      flex-wrap: wrap;
+      gap: 50px;
+    }
+
+    .content-text {
+      flex: 1 1 400px;
+    }
+    .animate-character {
+      text-transform: uppercase;
+      background-image: linear-gradient(
+        -228deg,
+        #231557 0%,
+        #44107a 29%,
+        #ff1361 67%,
+        #fff800 100%
+      );
+      background-size: 200% auto;
+      color: #fff;
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: textclip 2s linear infinite;
+      display: inline-block;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    @keyframes textclip {
+      to {
+        background-position: 200% center;
+      }
+    }
+
+    .content-text h1 {
+      font-size: 60px;
+      margin: 10px 0;
+      text-transform: uppercase;
+      animation: fadeUp 1.5s ease forwards, colorChange 4s linear infinite;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes colorChange {
+      0%   { color: #ff4d4d; }
+      25%  { color: #1e90ff; }
+      50%  { color: #32cd32; }
+      75%  { color: #ffa500; }
+      100% { color: #ff4d4d; }
+    }
+
+    .content-text p {
+      color: #020202;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .content-text input[type="submit"] {
+      background: linear-gradient(45deg, #1d5bff, #c7ff17);
+      color: white;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: bolder;
+      border: none;
+      cursor: pointer;
+    }
+
+    .content-text input[type="submit"]:hover {
+       background-color: #333;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 220px;
+      background-color: #e6e5e5;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(7, 7, 7, 0.3);
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-bottom: 1px solid #ddd;
+    }
+    .desc {
+      padding:15px;
+      font-size: 15px;
+      color: #444;
+      line-height: 1.2;
+      text-align: left;
+    }
+    .desc strong {
+      display: block;
+      font-size: 18px;
+      color: #000;
+      margin-bottom: 5px;
+      text-align: left;
+    }
+    .price {
+      color: #106223;
+      font-weight: bold;
+      font-size: 18px;
+      margin: 10px 0;
+      text-align: left;
+    }
+    .footer-container {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+     background: linear-gradient(45deg, #1d5bff, #c7ff17);
+      color: white;
+      padding: 30px 0;
+    }
+    .footer-box {
+      width: 250px;
+      text-align: left;
+    }
+    .footer-box h3 {
+      margin-bottom: 15px;
+      font-size: 20px;
+      text-transform: uppercase;
+     
+      padding-bottom: 2px;
+    }
+    .footer-box p {
+      margin: 8px 0;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .footer-box p:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h2>
+    <i class="fa fa-check"></i>&nbsp;
+    Home &nbsp; Men &nbsp; Women &nbsp; Collection &nbsp; Contact &nbsp;
+    <i style="margin-left: 450px" class="fa-solid fa-magnifying-glass"></i>&nbsp;
+    <i class="fa-solid fa-cart-shopping"></i>&nbsp;
+    <i class="fas fa-edit"></i>
+  </h2>
+
+  <div class="main-section">
+    <div class="content-text">
+      <p class="animate-character">Explore Limited Edition</p>
+      <h1 style="font-style: oblique;">Nike Limited<br>Edition</h1>
+      <p>
+        If buying resale, check condition, authenticity, receipts, box, tags.<br>
+        The secondary market for highly limited runs may inflate price significantly.<br>
+        For example, some limited editions are valued at ₹5 lakh+ in India for rare models.
+      </p>
+      <a href="nike shoose 3.html">
+      <input type="submit" value="BUY NOW"></a>
+    </div>
+
+    <div class="gallery">
+      <div class="card">
+        <a href="nike shoose 3.html">
+          <img src="https://i.pinimg.com/1200x/78/82/49/788249fdde8ee3b071afbaae1ef95709.jpg" alt="Nike Shoe 1">
+        </a>
+        <div class="desc">
+          <strong>Nike Shoe 1</strong>
+          Casual Sportswear<br>Patchwork Round<br>Outdoor Sport Shoes
+          <div class="price">$48.49</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="nike shoose 3.html">
+          <img src="https://i.pinimg.com/1200x/05/58/2b/05582bf3791f53b31ab169d2f19cfd53.jpg" alt="Nike Shoe 2">
+        </a>
+        <div class="desc">
+          <strong>Nike Shoe 2</strong>
+          Casual Sportswear<br>Patchwork Round<br>Outdoor Sport Shoes
+          <div class="price">$48.49</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <a href="nike shoose 3.html">
+          <img src="https://i.pinimg.com/736x/23/0e/f0/230ef0b710d412f7474b03d0e7ea2956.jpg" alt="Nike Shoe 3">
+        </a>
+        <div class="desc">
+          <strong>Nike Shoe 3</strong>
+          Casual Sportswear<br>Patchwork Round<br>Outdoor Sport Shoes
+          <div class="price">$48.49</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ <div class="footer-container">
+    <div class="footer-box">
+      <h3>Resources</h3>
+      <p>Find A Store</p>
+      <p>Become A Member</p>
+      <p>Running Shoe Finder</p>
+      <p>Product Advice</p>
+      <p>Nike Coaching</p>
+      <p>Send Us Feedback</p>
+    </div>
+    <div class="footer-box">
+      <h3>Help</h3>
+      <p>Get Help</p>
+      <p>Order Status</p>
+      <p>Delivery</p>
+      <p>Returns</p>
+      <p>Payment Option</p>
+      <p>Contact Us On Nike.com Inquiries</p>
+       <p>Contact Us On All Other Inquiries</p>
+    </div>
+    <div class="footer-box">
+      <h3>Company</h3>
+      <p>About Nike</p>
+      <p>Nike</p>
+      <p>Careers</p>
+      <p>Investors</p>
+      <p>Sustainability</p>
+      <p>Imapact</p>
+      <p>Report a Concern</p>
+    </div>
+   </body>
+</html>

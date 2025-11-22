@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nike Shoes Gallery</title>
+    <style>
+      body {
+        background: linear-gradient(65deg, #1d5bff, #c7ff17);
+        font-family: Arial, sans-serif;
+      }
+
+      h1 {
+       
+        margin-top: 20px;
+        font-size: 50px;
+        margin-left: 450px;
+      }
+
+      /* Gradient Animated Text */
+      .animate-character {
+        text-transform: uppercase;
+        background-image: linear-gradient(
+          -225deg,
+          #231557 0%,
+          #44107a 29%,
+          #ff1361 67%,
+          #fff800 100%
+        );
+        background-size: 200% auto;
+        color: #fff;
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: textclip 2s linear infinite;
+        display: inline-block;
+      }
+
+      @keyframes textclip {
+        to {
+          background-position: 200% center;
+        }
+      }
+
+      .btn {
+        padding: 5px;
+        font-size: 20px;
+        width: 80px;
+        border-radius: 6px;
+        cursor: pointer;
+        border: 2px solid #464646;
+        font-weight: bold;
+        margin: 20px;
+        background: linear-gradient(45deg, #1d5bff, #c7ff17);
+        color: white;
+        transition: all 0.3s ease;
+      }
+
+      .btn:hover {
+        background-color: black;
+        color: white;
+      }
+
+      .gallery {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 6px;
+        flex-wrap: wrap;
+      }
+
+      img {
+        width: 250px;
+        height: 300px;
+        background-color: #e6e5e5;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      img:hover {
+        transform: scale(1.1);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+      }
+    </style>
+  </head>
+
+  <body>
+    <a href="new.html">
+      <button type="button" class="btn">Back</button>
+    </a>
+
+    <h1 class="animate-character">NIKE SHOES</h1>
+
+    <div class="gallery">
+      <a target="_parent" href="https://i.pinimg.com/736x/bc/25/de/bc25deed27bfbd5dc6f8c50777d4c2ab.jpg">
+        <img src="https://i.pinimg.com/736x/bc/25/de/bc25deed27bfbd5dc6f8c50777d4c2ab.jpg" alt="shoe 1" />
+      </a>
+      <a target="_parent" href="https://i.pinimg.com/736x/81/94/49/819449a2f5984780737045366b2ae61c.jpg">
+        <img src="https://i.pinimg.com/736x/81/94/49/819449a2f5984780737045366b2ae61c.jpg" alt="shoe 2" />
+      </a>
+      <a target="_parent" href="https://i.pinimg.com/736x/c9/dc/8e/c9dc8e8e44853aaf1cf30189fe2f44d2.jpg">
+        <img src="https://i.pinimg.com/736x/c9/dc/8e/c9dc8e8e44853aaf1cf30189fe2f44d2.jpg" alt="shoe 3" />
+      </a>
+      <a target="_parent" href="https://i.pinimg.com/1200x/eb/82/21/eb822124cba486b8abcd487ca08bfb1e.jpg">
+        <img src="https://i.pinimg.com/1200x/eb/82/21/eb822124cba486b8abcd487ca08bfb1e.jpg" alt="shoe 4" />
+      </a>
+    </div>
+
+    <div class="gallery">
+      <a target="_parent" href="https://i.pinimg.com/1200x/48/cb/75/48cb7583bfd162017f3378fd9926e339.jpg">
+        <img src="https://i.pinimg.com/1200x/48/cb/75/48cb7583bfd162017f3378fd9926e339.jpg" alt="shoe 5" />
+      </a>
+      <a target="_parent" href="https://i.pinimg.com/1200x/ab/71/b3/ab71b3f957ae135e4e5c185f972f0901.jpg">
+        <img src="https://i.pinimg.com/1200x/ab/71/b3/ab71b3f957ae135e4e5c185f972f0901.jpg" alt="shoe 6" />
+      </a>
+      <a target="_parent" href="https://i.pinimg.com/736x/c2/ea/25/c2ea25bda769442bf3682ca615a26b77.jpg">
+        <img src="https://i.pinimg.com/736x/c2/ea/25/c2ea25bda769442bf3682ca615a26b77.jpg" alt="shoe 7" />
+      </a>
+      <a target="_parent" href="https://i.pinimg.com/1200x/1c/35/4c/1c354c1cf94092de77ba09ab47dcbec0.jpg">
+        <img src="https://i.pinimg.com/1200x/1c/35/4c/1c354c1cf94092de77ba09ab47dcbec0.jpg" alt="shoe 8" />
+      </a>
+    </div>
+  </body>
+</html>

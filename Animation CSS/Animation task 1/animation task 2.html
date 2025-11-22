@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animation Task</title>
+
+  <style>
+    body {
+      background-color: rgb(145, 142, 142);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .box1 {
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: rotateBox1 10s linear infinite;
+      box-shadow: 0 0 70px rgb(7, 151, 7);
+      background-color: green;
+    }
+
+    .box2 {
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      background: conic-gradient(black 0deg 90deg,
+          darkgreen 90deg 180deg,
+          black 180deg 270deg,
+          darkgreen 270deg 360deg);
+      animation: rotateBox2 8s linear infinite reverse;
+    }
+
+    .box3 {
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      background: conic-gradient(darkgreen 0deg 90deg,
+          black 90deg 180deg,
+          darkgreen 180deg 270deg,
+          black 270deg 360deg);
+      animation: rotateBox3 6 linear infinite;
+    }
+
+    .box4 {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      background: conic-gradient(white 0deg 90deg,
+          rgb(189, 187, 187) 90deg 180deg,
+          white 180deg 270deg,
+          rgb(185, 184, 184) 270deg 360deg);
+      animation: rotateBox4 5s linear infinite reverse;
+    }
+
+    .box5 {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: conic-gradient(rgb(146, 72, 72) 0deg 90deg,
+          rgb(66, 21, 21) 90deg 180deg,
+          rgb(146, 72, 72) 180deg 270deg,
+          rgb(66, 21, 21) 270deg 360deg);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: rotateBox5 4s linear infinite;
+    }
+
+    .box5 img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+    }
+
+    @keyframes rotateBox1 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes rotateBox2 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes rotateBox3 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes rotateBox4 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes rotateBox5 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box1">
+    <div class="box2">
+      <div class="box3">
+        <div class="box4">
+          <div class="box5">
+            <img src="image2.jpg" alt="Center Image">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

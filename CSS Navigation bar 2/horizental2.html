@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+ crossorigin="anonymous" />
+<title>Navigation Bar</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #f8f1f1;
+}
+ul li {
+  float: left;
+}
+ul li a {
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  transition:  1.3s;
+}
+ul li a:hover:not(.active) {
+  background-color: #868585;
+  color: white;
+}
+ul li a.active {
+  background-color: orange;
+  color: white;
+}
+.profile {
+  float: right;
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+}
+.profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+</style>
+</head>
+<body>
+<ul>
+  <li><a href="#super-market" class="active"><i class="fa-solid fa-cart-shopping"></i> Super Market</a></li>
+  <li><a href="#my-order"><i class="fa-brands fa-first-order"></i> My Order</a></li>
+  <li><a href="#payment"><i class="fa-solid fa-file-invoice"></i> Payment</a></li>
+  <li><a href="#shipping-tracking"><i class="fa-solid fa-truck"></i> Shipping Tracking</a></li>
+  <li><a href="#referral-program"><i class="fa-solid fa-users"></i> Referral Program</a></li>
+  <li><a href="#event"><i class="fa-solid fa-calendar"></i> Event</a></li>
+  <li><a href="#news"><i class="fa-solid fa-newspaper"></i> News</a></li>
+
+  <div class="profile">
+    <li><a href="#login"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+    <img src="https://i.pinimg.com/736x/36/8a/14/368a146bea52e53e4112ac9e109827ca.jpg" alt="image">
+    <li><a href="#logout"><i class="fa-solid fa-left-from-bracket"></i> Logout</a></li>
+    
+  </div>
+</ul>
+</body>
+</html>

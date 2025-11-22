@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Text Background</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #000;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .center h1 {
+      font-size: 100px;
+      font-weight: 700;
+      font-style: italic;            /* ← ITALIC added */
+      text-transform: uppercase;
+      color: rgba(255, 0, 0, 0.1);
+      background-image: url('https://cdn-images-1.medium.com/max/2000/1*Jalb56N34pBIGCjQULtW3A.jpeg');
+      background-size: cover;
+      -webkit-background-clip: text;
+      background-clip: text;
+      animation: background-text-animation 15s linear infinite;
+      text-align: left;
+    }
+
+    @keyframes background-text-animation {
+      0% {
+        background-position: left 0px top 50%;
+      }
+      50% {
+        background-position: left 1500px top 50%;
+      }
+      100% {
+        background-position: left 0px top 50%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="center">
+    <h1 style="margin-left: 80px;">SUNEEL RAJPUT</h1>
+    <h1>HIMANSHU RAJPUT</h1>
+  </div>
+</body>
+</html>
